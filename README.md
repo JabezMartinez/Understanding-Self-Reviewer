@@ -1,5 +1,3 @@
-# Understanding-Self-Reviewer
-
 # Understanding the Self – Reviewer Quiz Game
 
 A retro, terminal-style quiz game for reviewing **Understanding the Self** (GE course). Pick a chapter, a section, or a mixed set, answer multiple-choice questions, and learn a "Did you know?" fact after each answer.
