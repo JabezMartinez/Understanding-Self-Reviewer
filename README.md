@@ -93,4 +93,4 @@ This is an unofficial study aid made for review purposes. Always check your cour
 
 ## License
 
-Add a license of your choice (for example, [MIT](https://choosealicense.com/licenses/mit/)).
+MIT License Copyright (c) 2026 Jabez Martinez
