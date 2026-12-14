@@ -26,3 +26,6 @@ p{margin:.3rem 0}.muted{color:var(--muted);font-size:.9rem}
 .big{font-size:2.2rem;font-weight:bold;margin:.4rem 0}
 hr{border:0;border-top:2px dashed var(--muted);margin:12px 0}
 li{margin:.3rem 0}
+h3{margin:.8rem 0 .2rem;font-size:1rem}
+.tag{border:2px solid var(--accent);color:var(--accent);padding:1px 8px;font-size:.85rem;font-weight:bold}
+.box>.typed{display:block;width:calc(100% - 32px);margin:8px 16px;padding:10px 12px;font:inherit;color:var(--ink);background:var(--panel);border:2px solid var(--ink)}
